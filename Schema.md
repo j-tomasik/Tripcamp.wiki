@@ -3,58 +3,54 @@
 **Users**
 
 |Column Name   | Data Type  | Details  |   
-|---|---|---|
-|   |   |   |   
-|   |   |   |  
-|   |   |   |   
-|   |   |   |   
-|   |   |   |  
-|   |   |   |  
-|   |   |   |   
-|   |   |   |  
-|   |   |   |  
-|   |   |   | 
+|---|---|---|  
+| id  | integer  | not null, primary key  |   
+| first_name  | string  | not null  |  
+| last_name  | string  | not null  |   
+| email  | string  | not null, unique, indexed  |   
+| zipcode  | integer  | not null  |  
+| bookings  | array  | not null  |  
+| password_digest  | string  | not null  |   
+| session_token  | string  | not null, unique, indexed  |  
+| created_at  | datetime  | not null  |  
+| updated_at  | datetime  | not null  | 
 
 **Spots**
 |Column Name   | Data Type  | Details  |   
 |---|---|---|
-|   |   |   |   
-|   |   |   |  
-|   |   |   |   
-|   |   |   |   
-|   |   |   |  
-|   |   |   |  
-|   |   |   |   
-|   |   |   |  
-|   |   |   |  
-|   |   |   | 
+| id   | integer  | not null, primary key  |   
+| description  | text  | not null  |  
+| longitude  | float  | not null  |   
+| latitude  | float  | not null  |   
+| photo  | array  | not null  |  
+| spot_type  | string  | not null  |  
+| details  | hash  | not null  |   
+| activities  | array  | optional  |  
+| created_at  | datetime  | not null  |  
+| updated_at  | datetime  | not null  | 
 
 **Reviews**
 
 |Column Name   | Data Type  | Details  |   
 |---|---|---|
-|   |   |   |   
-|   |   |   |  
-|   |   |   |   
-|   |   |   |   
-|   |   |   |  
-|   |   |   |  
-|   |   |   |   
-|   |   |   |  
-|   |   |   |  
-|   |   |   | 
+| id  | integer  | not null, primary key  |   
+| title  | string  | not null  |  
+| body  | string  | not null  |   
+| recommended  | boolean  | not null  |   
+| author_id  | integer  | not null, foreign_key, indexed  |  
+| spot_id  | integer  | not null, foreign_key, indexed  |  
+| password_digest  | string  | not null  |   
+| created_at  | datetime  | not null  |  
+| updated_at  | datetime  | not null  | 
 
 **Bookings**
 
 |Column Name   | Data Type  | Details  |   
 |---|---|---|
-|   |   |   |   
-|   |   |   |  
-|   |   |   |   
-|   |   |   |   
-|   |   |   |  
-|   |   |   |  
-|   |   |   |   
-|   |   |   |  
-|   |   |   |  
-|   |   |   | 
+| id  | integer  | not null, primary_key  |   
+| start_date  | date  | not null  |  
+| end_date  | date  | not null  |   
+| user_id  | integer  | not null, foreign_key, indexed  |   
+| spot_id  | integer  | not null, foreign_key, indexed  |  
+| created_at  | datetime  | not null  |  
+| updated_at  | datetime  | not null  |   
