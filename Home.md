@@ -1,3 +1,11 @@
-Welcome to the tripcamp wiki!
+Welcome to the Tripcamp wiki!
+
+# Tripcamp Proposal
+
+[TripCamp Heroku](this link will be created later)
+
++ [MVP List](mvp-list)
+
++ [Schema](schema)
 
 
