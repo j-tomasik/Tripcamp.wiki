@@ -1,4 +1,4 @@
-# Postegres Database Schema
+# Postgres Database Schema
 
 **Users**
 
@@ -14,6 +14,9 @@
 | session_token  | string  | not null, unique, indexed  |  
 | created_at  | datetime  | not null  |  
 | updated_at  | datetime  | not null  | 
+
+- index on email, unique: true
+- index on session_token, unique: true
 
 **Spots**
 |Column Name   | Data Type  | Details  |   
@@ -43,6 +46,10 @@
 | created_at  | datetime  | not null  |  
 | updated_at  | datetime  | not null  | 
 
+- author_id references users
+- spot_id references spots
+- index on author_id and spot_id
+
 **Bookings**
 
 |Column Name   | Data Type  | Details  |   
@@ -54,3 +61,7 @@
 | spot_id  | integer  | not null, foreign_key, indexed  |  
 | created_at  | datetime  | not null  |  
 | updated_at  | datetime  | not null  |   
+
+- user_id references users
+- spot_id references spots
+- index on user_id and spot_id
