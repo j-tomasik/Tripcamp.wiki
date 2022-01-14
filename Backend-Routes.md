@@ -12,8 +12,10 @@
 * POST /api/session - log in
 * DELETE /api/session - log out
 
-## Locations
+## Spots
 
-## Bookings Reviews
+## Reviews
+
+## Bookings
 
 
