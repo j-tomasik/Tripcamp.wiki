@@ -8,6 +8,6 @@ Welcome to the Tripcamp wiki!
 
 + [Schema](schema)
 
-+ [Backend Routes(backend-routes)
++ [Backend Routes](backend-routes)
 
 
