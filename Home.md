@@ -12,4 +12,5 @@ Welcome to the Tripcamp wiki!
 
 + [Sample State](sample-state)
 
++ [Frontend Routes](frontend-routes)
 
