@@ -6,7 +6,6 @@
         id: 1,
         title: "Yellowstone",
         images: url,
-        structure: cabin,
         amenities: [3, 2, 4],
         activities: [1,7,8],
         reviews: [4,20,8],
@@ -32,7 +31,6 @@
         images: url,
         amenities: [15, 2],
         activities: [9,5],
-        structure: [condo],
         reviews: [3, 26, 82],
         host_id: 11,
         booked_dates: {
