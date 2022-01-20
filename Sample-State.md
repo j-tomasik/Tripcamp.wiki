@@ -5,7 +5,7 @@
       1: {
         id: 1,
         title: "Yellowstone",
-        images: url,
+        images: "url",
         amenities: [3, 2, 4],
         activities: [1,7,8],
         reviews: [4,20,8],
@@ -28,7 +28,7 @@
       2: {
         id: 2,
         title: "Grand Canyon",
-        images: url,
+        images: "url",
         amenities: [15, 2],
         activities: [9,5],
         reviews: [3, 26, 82],
@@ -50,8 +50,8 @@
     users: {
       3: {
         id: 3,
-        firstname: John,
-        lastname: Doe,
+        firstname: "John",
+        lastname: "Doe",
         email: "JoeDoe@witnessprotection.com",
         hosted_spots: [1, 3],
         bookings: [2, 4, 17],
@@ -60,8 +60,8 @@
       },
       10: {
         id: 10,
-        firstname: Dua,
-        lastname: Lipa,
+        firstname: "Dua",
+        lastname: "Lipa",
         email: "DuaLipa@bookings.com",
         reviews: [2, 6, 9],
         imgUrl: url,
@@ -121,7 +121,7 @@
 
    },
    ui: {
-      loading: <mapComponent>, true/false
+      loading: mapComponent, boolean,
       modal: "signup"
    },
    errors: {
