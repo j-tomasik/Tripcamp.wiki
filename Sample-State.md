@@ -5,11 +5,11 @@
       1: {
         id: 1,
         title: "Yellowstone",
-        images: <dir photos>
+        images: url,
         structure: cabin,
         amenities: [3, 2, 4],
         activities: [1,7,8],
-        reviews: [4,20,8]
+        reviews: [4,20,8],
         host_id: 11,
         number_of_sites: 8,
         number_of_guests_per_site: 3,
@@ -30,11 +30,11 @@
         id: 2,
         title: "Grand Canyon",
         cover-image: <cover-image-url>
-        images: <dir photos>
+        images: url,
         amenities: [15, 2],
         activities: [9,5],
-        structure: [condo]
-        reviews: [3, 26, 82]
+        structure: [condo],
+        reviews: [3, 26, 82],
         host_id: 11,
         booked_dates: {
            id: 3
