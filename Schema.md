@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-**Users**
+**`Users`**
 
 |`Column Name`   | `Data Type`  | `Details`  |   
 |---|---|---|  
@@ -18,23 +18,22 @@
 - index on email, unique: true
 - index on session_token, unique: true
 
-**Spots**
-|Column Name   | Data Type  | Details  |   
+**`Spots`**
+| `Column Name`   | `Data Type`  | `Details`  |   
 |---|---|---|
 | id   | integer  | not null, primary key  |   
 | description  | text  | not null  |  
 | longitude  | float  | not null  |   
 | latitude  | float  | not null  |   
-| photo  | array  | not null  |  
 | spot_type  | string  | not null  |  
 | details  | hash  | not null  |   
 | activities  | array  | optional  |  
 | created_at  | datetime  | not null  |  
 | updated_at  | datetime  | not null  | 
 
-**Reviews**
+**`Reviews`**
 
-|Column Name   | Data Type  | Details  |   
+| `Column Name`   | `Data Type`  | `Details`  |   
 |---|---|---|
 | id  | integer  | not null, primary key  |   
 | title  | string  | not null  |  
@@ -50,9 +49,9 @@
 - spot_id references spots
 - index on author_id and spot_id
 
-**Bookings**
+**`Bookings`**
 
-|Column Name   | Data Type  | Details  |   
+|`Column Name`   | `Data Type`  | `Details`  |   
 |---|---|---|
 | id  | integer  | not null, primary_key  |   
 | start_date  | date  | not null  |  
