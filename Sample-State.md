@@ -21,15 +21,14 @@
         },
         min_stay: 2,
         location:{
-             long: 44°35′47″N
-             lat: 110°32′50″W
+             long: 44°35′47″N,
+             lat: 110°32′50″W,
              state: 'Wyoming'
             }
       },
       2: {
         id: 2,
         title: "Grand Canyon",
-        cover-image: <cover-image-url>
         images: url,
         amenities: [15, 2],
         activities: [9,5],
@@ -44,9 +43,9 @@
         min_stay: 2,
         number_of_guests: 3,
         location:{
-             long: 36°18′N   
-             lat: 112°36′W
-             state: Arizona
+             long: 36°18′N,   
+             lat: 112°36′W,
+             state: 'Arizona'
             }
       },
     },
@@ -59,7 +58,7 @@
         hosted_spots: [1, 3],
         bookings: [2, 4, 17],
         bookers: [1, 23],
-        image_url: <image path>        
+        image_url: url,        
       },
       10: {
         id: 10,
@@ -67,7 +66,7 @@
         lastname: Lipa,
         email: "DuaLipa@bookings.com",
         reviews: [2, 6, 9],
-        imgUrl: <image_url>
+        imgUrl: url,
       }
     },
     reviews: {
@@ -77,7 +76,7 @@
         spot_id: 21,
         host_id: 2,
         rating: 5,
-        title: "Nature is great"
+        title: "Nature is great",
         body: "this place was unreal",
         parent_comment_id: null 
       }
@@ -86,8 +85,8 @@
         user_id: 2,
         host_id: 7,
         spot_id: 14,
-        title: "Needed the fresh air"
-        body: "Will be coming back ASAP"
+        title: "Needed the fresh air",
+        body: "Will be coming back ASAP",
         parent_comment_id: null
       },
       15: {
@@ -95,7 +94,7 @@
         user_id: 8,
         host_id: 8,
         spot_id: 14,
-        body: "Glad you enjoyed the trip!"
+        body: "Glad you enjoyed the trip!",
         parent_comment_id: 13
       }
 
@@ -105,21 +104,21 @@
       31: {
         id: 31,
         user_id: 5,
-        host_id: 22
+        host_id: 22,
         spot_id: 42,
         number_of_guests: 3,
-        start-date: 2022.10.02
-        end-date: 2022.10.08
+        start_date: 2022.10.02,
+        end_date: 2022.10.08
       },
 
      10: {
         id: 10,
         user_id: 2,
-        host_id: 3
+        host_id: 3,
         spot_id: 4,
         number_of_guests: 1,
-        start-date: 2022.10.02
-        end-date: 2022.10.08
+        start_date: 2022.10.02,
+        end_date: 2022.10.08
       },
 
    },
