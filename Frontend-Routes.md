@@ -7,7 +7,7 @@
 The following routes, defined in APP, components in the main Content area.
 
 * `/`
- * `Splash`
+  * `Splash`
 * `/login`
   * Modal `SessionForm`
   * Modal `HostSessionForm`
