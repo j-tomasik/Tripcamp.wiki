@@ -5,8 +5,8 @@
 | Column Name  | Data Type  | Details  |   
 |---|---|---|  
 | `id`  | integer  | not null, primary key  |   
-| `first_name`  | string  | not null  |  
-| `last_name`  | string  | not null  |   
+| `firstname`  | string  | not null  |  
+| `lastname`  | string  | not null  |   
 | `email`  | string  | not null, unique, indexed  |   
 | `zipcode`  | integer  | not null  |  
 | `bookings`  | array  | not null  |  
