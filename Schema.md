@@ -21,7 +21,8 @@
 **`Spots`**
 | Column Name   | Data Type  | Details  |   
 |---|---|---|
-| `id`   | integer  | not null, primary key  |   
+| `id`   | integer  | not null, primary key  |  
+| `name`  | text  | not null  |  
 | `description`  | text  | not null  |  
 | `longitude`  | float  | not null  |   
 | `latitude`  | float  | not null  |   
