@@ -24,9 +24,8 @@
 | `id`   | integer  | not null, primary key  |  
 | `name`  | text  | not null  |  
 | `description`  | text  | not null  |  
-| `longitude`  | float  | not null  |   
-| `latitude`  | float  | not null  |   
-| `spot_type`  | string  | not null  |  
+| `lng`  | float  | not null  |   
+| `lat`  | float  | not null  |    
 | `details`  | hash  | not null  |   
 | `activities`  | array  | optional  |  
 | `created_at`  | datetime  | not null  |  
